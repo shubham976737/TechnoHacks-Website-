@@ -1,0 +1,276 @@
+/* ==========================================================================
+   TechnoHacks Solutions Pvt. Ltd. — Unified Portal Dashboard UI
+   ========================================================================== */
+
+:root {
+  --th-sidebar-w: 264px;
+  --th-topbar-h: 66px;
+}
+
+body.th-portal-body {
+  background-color: #F1F5F9;
+  color: #111827;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Sidebar */
+.th-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--th-sidebar-w);
+  background: linear-gradient(180deg, #0B1220 0%, #0F1A2E 100%);
+  color: #CBD5E1;
+  z-index: 1040;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+.th-sidebar-brand {
+  height: var(--th-topbar-h);
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.th-sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 0.75rem;
+}
+.th-sidebar-nav::-webkit-scrollbar {
+  width: 5px;
+}
+.th-sidebar-nav::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+}
+.th-nav-section {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #64748B;
+  padding: 0.85rem 0.85rem 0.35rem;
+}
+.th-side-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.62rem 0.9rem;
+  border-radius: 10px;
+  color: #CBD5E1;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+  transition: background 0.18s, color 0.18s;
+}
+.th-side-link i {
+  font-size: 1.05rem;
+  color: #94A3B8;
+  width: 20px;
+  text-align: center;
+  transition: color 0.18s;
+}
+.th-side-link:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #FFFFFF;
+}
+.th-side-link:hover i {
+  color: #38BDF8;
+}
+.th-side-link.active {
+  background: linear-gradient(90deg, #2563EB 0%, #1D4ED8 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.65);
+}
+.th-side-link.active i {
+  color: #FFFFFF;
+}
+.th-sidebar-footer {
+  padding: 0.9rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+/* Main Area */
+.th-portal-main {
+  margin-left: var(--th-sidebar-w);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.th-topbar {
+  height: var(--th-topbar-h);
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+.th-portal-content {
+  padding: 1.5rem;
+  flex: 1;
+}
+.th-portal-footer {
+  padding: 1rem 1.5rem;
+  background: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  font-size: 0.82rem;
+  color: #64748B;
+}
+
+/* Backdrop for mobile sidebar */
+.th-sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 18, 32, 0.55);
+  z-index: 1035;
+  display: none;
+}
+.th-sidebar-backdrop.show {
+  display: block;
+}
+
+/* Dashboard Cards */
+.th-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 6px rgba(11, 18, 32, 0.03);
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+}
+.th-kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(11, 18, 32, 0.1);
+}
+.th-kpi-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+.th-panel {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  box-shadow: 0 1px 6px rgba(11, 18, 32, 0.03);
+}
+.th-panel-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #E2E8F0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.th-panel-body {
+  padding: 1.25rem;
+}
+
+/* Tables */
+.th-table {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
+.th-table thead th {
+  background: #F8FAFC;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 0.78rem 0.9rem;
+  white-space: nowrap;
+}
+.th-table tbody td {
+  padding: 0.78rem 0.9rem;
+  vertical-align: middle;
+  border-color: #F1F5F9;
+}
+.th-table tbody tr:hover {
+  background-color: #F8FAFC;
+}
+
+/* Timeline (CRM & Audit) */
+.th-timeline {
+  border-left: 2px solid #E2E8F0;
+  padding-left: 1.15rem;
+  margin-left: 0.4rem;
+}
+.th-timeline-item {
+  position: relative;
+  margin-bottom: 1rem;
+}
+.th-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1.52rem;
+  top: 0.35rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2563EB;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 2px #BFDBFE;
+}
+
+/* Quiz Timer Badge */
+.th-quiz-timer {
+  position: sticky;
+  top: 78px;
+  z-index: 20;
+}
+
+/* Notification Bell Dot */
+.th-notif-btn {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #F1F5F9;
+  color: #334155;
+  text-decoration: none;
+  transition: background 0.18s;
+}
+.th-notif-btn:hover {
+  background: #E2E8F0;
+  color: #0B1220;
+}
+.th-notif-count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #DC2626;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 2px solid #fff;
+}

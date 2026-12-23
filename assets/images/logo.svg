@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="thGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="url(#thGrad)"/>
+  <path d="M13 17H29V21.5H23.2V34H18.8V21.5H13V17Z" fill="#FFFFFF"/>
+  <path d="M27.5 23H31.5V34H27.5V23Z" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="33.5" cy="17.5" r="3" fill="#0B1220" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="52" y="24" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-weight="800" font-size="18" fill="#0B1220" letter-spacing="-0.4">Techno<tspan fill="#2563EB">Hacks</tspan></text>
+  <text x="52" y="38" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-weight="600" font-size="8.5" fill="#64748B" letter-spacing="1.6">SOLUTIONS PVT. LTD.</text>
+</svg>

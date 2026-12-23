@@ -1,0 +1,31 @@
+# Local IDE / Tool Metadata
+.codeatlas/
+.vscode/
+.idea/
+*.sublime-*
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime Logs & Temp Files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# User-Uploaded Private Files (keep directory structure & .htaccess rules)
+uploads/avatars/*
+uploads/resumes/*
+uploads/course-materials/*
+uploads/assignments/*
+uploads/internships/*
+uploads/enquiries/*
+uploads/course-thumbnails/*
+!uploads/**/.htaccess
+!uploads/**/.gitkeep
+
+# Optional Local Environment Overrides
+config/database.local.php
+.env

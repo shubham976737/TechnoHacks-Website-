@@ -1,0 +1,42 @@
+/* ==========================================================================
+   TechnoHacks Solutions Pvt. Ltd. — Responsive Styles
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .th-sidebar {
+    transform: translateX(-100%);
+  }
+  .th-sidebar.open {
+    transform: translateX(0);
+  }
+  .th-portal-main {
+    margin-left: 0;
+  }
+  .th-hero {
+    padding: 3.75rem 0 3.25rem;
+  }
+  .th-section {
+    padding: 3.5rem 0;
+  }
+  .th-cta-band {
+    padding: 2.25rem 1.75rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .th-topbar {
+    padding: 0 1rem;
+  }
+  .th-portal-content {
+    padding: 1rem;
+  }
+  .th-hero h1 {
+    font-size: 2rem;
+  }
+  .th-page-hero {
+    padding: 2.75rem 0 2.5rem;
+  }
+  .th-kpi-card {
+    padding: 1rem;
+  }
+}

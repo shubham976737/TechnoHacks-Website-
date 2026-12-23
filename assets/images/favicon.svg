@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="thFav" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#thFav)"/>
+  <path d="M12 16H31V21H24V34H19V21H12V16Z" fill="#FFFFFF"/>
+  <rect x="28" y="23" width="4.5" height="11" rx="1" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="35" cy="17.5" r="3" fill="#0B1220" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>
